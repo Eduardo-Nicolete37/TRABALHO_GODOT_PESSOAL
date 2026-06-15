@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://dc4o6hreaycek"]
+
+[ext_resource type="Script" uid="uid://k1r1gfj1483j" path="res://camera_2d.gd" id="1_u0e42"]
+
+[node name="Camera2D" type="Camera2D"]
+limit_bottom = 208
+script = ExtResource("1_u0e42")

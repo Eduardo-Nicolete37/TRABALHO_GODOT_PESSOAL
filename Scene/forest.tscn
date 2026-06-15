@@ -1,0 +1,176 @@
+[gd_scene format=4 uid="uid://brarhxljoqrth"]
+
+[ext_resource type="PackedScene" uid="uid://dc4o6hreaycek" path="res://camera_2d.tscn" id="1_0ca2o"]
+[ext_resource type="PackedScene" uid="uid://bcufvgtcapogm" path="res://entidades/player.tscn" id="1_07h3t"]
+[ext_resource type="Texture2D" uid="uid://bqvgxdclww83f" path="res://Sprites/Seasonal Tilesets/2 - Autumn Forest/Terrain (16 x 16).png" id="2_o2q3j"]
+[ext_resource type="Texture2D" uid="uid://b0igwam7a10lo" path="res://Sprites/Seasonal Tilesets/2 - Autumn Forest/Background parts/6 - Distant_trees.png" id="3_o2q3j"]
+[ext_resource type="Texture2D" uid="uid://14sihj8a1rqy" path="res://Sprites/Seasonal Tilesets/2 - Autumn Forest/Background parts/5 - Tree_row_BG_2.png" id="4_ffbcr"]
+[ext_resource type="Texture2D" uid="uid://dnrfa24f1wfd5" path="res://Sprites/Seasonal Tilesets/2 - Autumn Forest/Background parts/4 - Tree_row_BG_1.png" id="5_0ca2o"]
+[ext_resource type="Texture2D" uid="uid://b5i8e6hhgr3fj" path="res://Sprites/Seasonal Tilesets/2 - Autumn Forest/Background parts/3 - Bottom_leaf_piles.png" id="6_p1i8u"]
+[ext_resource type="Texture2D" uid="uid://08ucbligrjpf" path="res://Sprites/Seasonal Tilesets/2 - Autumn Forest/Background parts/2 - Trees.png" id="7_2dvii"]
+[ext_resource type="Texture2D" uid="uid://dbsj4fho6yt5v" path="res://Sprites/Seasonal Tilesets/2 - Autumn Forest/Background parts/1 - Leaf_top.png" id="8_uehro"]
+[ext_resource type="PackedScene" uid="uid://c2affj54xnclq" path="res://levelend.tscn" id="10_p1i8u"]
+[ext_resource type="PackedScene" uid="uid://cgatmk5kaps5v" path="res://entidades/enemy.tscn" id="11_2dvii"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wxqtn"]
+texture = ExtResource("2_o2q3j")
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 1.16908, -8, 1.16908)
+3:1/0/physics_layer_0/polygon_0/one_way = true
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 1.16908, -8, 1.16908)
+4:1/0/physics_layer_0/polygon_0/one_way = true
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 1.16908, -8, 1.16908)
+5:1/0/physics_layer_0/polygon_0/one_way = true
+11:1/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:2/0 = 0
+11:2/0 = 0
+1:3/0 = 0
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+6:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:3/0 = 0
+7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+15:3/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+11:4/0 = 0
+3:5/0 = 0
+3:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:5/0 = 0
+4:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:5/0 = 0
+5:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:5/0 = 0
+3:6/0 = 0
+3:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:6/0 = 0
+4:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:6/0 = 0
+5:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:8/0 = 0
+4:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:6/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_jlusy"]
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 6
+sources/0 = SubResource("TileSetAtlasSource_wxqtn")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2dvii"]
+size = Vector2(20, 180.5)
+
+[node name="Forest" type="Node2D" unique_id=2080526139]
+position = Vector2(1, 1)
+metadata/_edit_vertical_guides_ = [830.0]
+
+[node name="Camera2D" parent="." unique_id=1016672257 instance=ExtResource("1_0ca2o")]
+position = Vector2(16, 96)
+limit_left = 1
+limit_top = 0
+limit_right = 830
+
+[node name="Player" parent="." unique_id=1639996284 instance=ExtResource("1_07h3t")]
+position = Vector2(16, 96)
+
+[node name="Floor" type="TileMapLayer" parent="." unique_id=322532371]
+position = Vector2(-2, 62)
+tile_map_data = PackedByteArray("AAAAAAcAAAABAAMAAAABAAcAAAACAAMAAAACAAcAAAACAAMAAAADAAcAAAACAAMAAAAEAAcAAAACAAMAAAAFAAcAAAACAAMAAAAGAAcAAAACAAMAAAAHAAcAAAACAAMAAAAIAAcAAAACAAMAAAAJAAcAAAACAAMAAAALAAcAAAAEAAIAAAAMAAcAAAAEAAIAAAANAAcAAAAEAAIAAAAOAAcAAAAEAAIAAAAPAAcAAAAEAAIAAAAQAAcAAAAEAAIAAAARAAcAAAACAAMAAAASAAcAAAACAAMAAAATAAcAAAACAAMAAAAUAAcAAAACAAMAAAAVAAcAAAACAAMAAAAWAAcAAAACAAMAAAAXAAcAAAAGAAMAAAAYAAcAAAAGAAMAAAAZAAcAAAAGAAMAAAAaAAcAAAAGAAMAAAAbAAcAAAAGAAMAAAAcAAcAAAAGAAMAAAAdAAcAAAAGAAMAAAAeAAcAAAAGAAMAAAAfAAcAAAAGAAMAAAAgAAcAAAAGAAMAAAAhAAcAAAAGAAMAAAAiAAcAAAAGAAMAAAAjAAcAAAAGAAMAAAAkAAcAAAAGAAMAAAAlAAcAAAAGAAMAAAAmAAcAAAAGAAMAAAAnAAcAAAAGAAMAAAAoAAcAAAAGAAMAAAApAAcAAAAGAAMAAAAqAAcAAAAGAAMAAAArAAcAAAAGAAMAAAAsAAcAAAAGAAMAAAAtAAcAAAAGAAMAAAAuAAcAAAAGAAMAAAAvAAcAAAAGAAMAAAAwAAcAAAAGAAMAAAAxAAcAAAAGAAMAAAAyAAcAAAAGAAMAAAAzAAcAAAAGAAMAAAA0AAcAAAAGAAMAAAA1AAcAAAAGAAMAAAA2AAcAAAAGAAMAAAA3AAcAAAAGAAMAAAA4AAcAAAAGAAMAAAA5AAcAAAAGAAMAAAA6AAcAAAAGAAMAAAA7AAcAAAAGAAMAAAA8AAcAAAAGAAMAAAA9AAcAAAAGAAMAAAA+AAcAAAAGAAMAAAA/AAcAAAAGAAMAAABAAAcAAAAGAAMAAABBAAcAAAAGAAMAAABCAAcAAAAGAAMAAABDAAcAAAAGAAMAAABEAAcAAAAGAAMAAABFAAcAAAAGAAMAAABGAAcAAAAHAAMAAAAAAAgAAAADAAYAAAABAAgAAAAEAAgAAAACAAgAAAAEAAgAAAADAAgAAAAEAAYAAAAEAAgAAAAEAAYAAAAGAAgAAAAEAAYAAAAHAAgAAAAEAAYAAAAIAAgAAAAEAAYAAAAJAAgAAAAEAAYAAAANAAgAAAAEAAYAAAAOAAgAAAAEAAYAAAAFAAgAAAAEAAYAAAAKAAgAAAAEAAYAAAALAAgAAAAEAAYAAAAMAAgAAAAEAAYAAAAPAAgAAAAEAAYAAAAQAAgAAAAEAAYAAAARAAgAAAAEAAYAAAASAAgAAAAEAAYAAAAWAAgAAAAEAAYAAAAXAAgAAAAEAAYAAAAYAAgAAAAEAAYAAAAZAAgAAAAEAAYAAAAaAAgAAAAEAAYAAAAbAAgAAAAEAAYAAAAcAAgAAAAEAAYAAAAdAAgAAAAEAAYAAAAeAAgAAAAEAAYAAAAfAAgAAAAEAAYAAAAgAAgAAAAEAAYAAAAhAAgAAAAEAAYAAAAiAAgAAAAEAAYAAAAjAAgAAAAEAAYAAAATAAgAAAAEAAYAAAAUAAgAAAAEAAYAAAAVAAgAAAAEAAYAAAAkAAgAAAAEAAYAAAAlAAgAAAAEAAYAAAAmAAgAAAAEAAYAAAAnAAgAAAAEAAYAAAAoAAgAAAAEAAYAAAApAAgAAAAEAAYAAAAqAAgAAAAEAAYAAAArAAgAAAAEAAYAAAAsAAgAAAAEAAYAAAAtAAgAAAAEAAYAAAAuAAgAAAAEAAYAAAAvAAgAAAAEAAYAAAAwAAgAAAAEAAYAAAAxAAgAAAAEAAYAAAAyAAgAAAAEAAYAAAAzAAgAAAAEAAYAAAA0AAgAAAAEAAYAAAA1AAgAAAAEAAYAAAA2AAgAAAAEAAYAAAA3AAgAAAAEAAYAAAA4AAgAAAAEAAYAAAA5AAgAAAAEAAYAAAA6AAgAAAAEAAYAAAA7AAgAAAAEAAYAAAA8AAgAAAAEAAYAAAA9AAgAAAAEAAYAAAA+AAgAAAAEAAYAAAA/AAgAAAAEAAYAAABAAAgAAAAEAAYAAABBAAgAAAAEAAYAAABFAAgAAAAEAAYAAABEAAgAAAAEAAYAAABDAAgAAAAEAAYAAABCAAgAAAAEAAYAAABGAAgAAAAFAAYAAAAKAAcAAAAEAAIAAAAKAAYAAAABAAMAAAALAAYAAAAEAAQAAAALAAUAAAABAAMAAAAMAAQAAAABAAMAAAAMAAUAAAAEAAQAAAAMAAYAAAAEAAQAAAANAAYAAAAEAAQAAAANAAUAAAAEAAQAAAANAAQAAAAEAAQAAAANAAMAAAABAAMAAAAOAAMAAAACAAMAAAAOAAQAAAAEAAQAAAAPAAQAAAAEAAIAAAAQAAQAAAAEAAIAAAAQAAUAAAAEAAQAAAAQAAYAAAAEAAQAAAAPAAYAAAAEAAQAAAAOAAYAAAAEAAQAAAAOAAUAAAAEAAQAAAAPAAUAAAAEAAQAAAAPAAMAAAACAAMAAAAQAAMAAAACAAMAAAAVAAQAAAADAAIAAAAWAAQAAAAEAAIAAAAXAAQAAAAFAAIAAAAVAAMAAAADAAEAAAAWAAMAAAAEAAEAAAAXAAMAAAAFAAEAAAAaAAEAAAADAAEAAAAaAAIAAAADAAIAAAAbAAEAAAAEAAEAAAAbAAIAAAAEAAIAAAAcAAEAAAAFAAEAAAAcAAIAAAAFAAIAAAAfAAAAAAADAAEAAAAfAAEAAAADAAIAAAAgAAAAAAAEAAEAAAAgAAEAAAAEAAIAAAAhAAAAAAAFAAEAAAAhAAEAAAAFAAIAAAAkAAEAAAADAAIAAAAmAAAAAAAFAAEAAAAmAAEAAAAFAAIAAAAkAAAAAAADAAEAAAAlAAAAAAAEAAEAAAAlAAEAAAAEAAIAAAApAAAAAAADAAEAAAApAAEAAAADAAIAAAAqAAAAAAAEAAEAAAAqAAEAAAAEAAIAAAArAAAAAAAFAAEAAAArAAEAAAAFAAIAAAAuAAIAAAADAAEAAAAuAAMAAAADAAIAAAAvAAIAAAAEAAEAAAAvAAMAAAAEAAIAAAAwAAIAAAAFAAEAAAAwAAMAAAAFAAIAAAA=")
+tile_set = SubResource("TileSet_jlusy")
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1708011903]
+
+[node name="6" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1070741707]
+motion_scale = Vector2(0.1, 0.1)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite" type="Sprite2D" parent="ParallaxBackground/6" unique_id=1776029701]
+position = Vector2(0, -10)
+scale = Vector2(1, 1.04808)
+texture = ExtResource("3_o2q3j")
+centered = false
+
+[node name="5" type="ParallaxLayer" parent="ParallaxBackground" unique_id=858887134]
+motion_scale = Vector2(0.2, 0.2)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite" type="Sprite2D" parent="ParallaxBackground/5" unique_id=923615911]
+position = Vector2(0, -10)
+scale = Vector2(1, 1.04808)
+texture = ExtResource("4_ffbcr")
+centered = false
+
+[node name="4" type="ParallaxLayer" parent="ParallaxBackground" unique_id=2093539607]
+motion_scale = Vector2(0.3, 0.3)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite" type="Sprite2D" parent="ParallaxBackground/4" unique_id=1428839864]
+position = Vector2(0, -10)
+scale = Vector2(1, 1.04808)
+texture = ExtResource("5_0ca2o")
+centered = false
+
+[node name="3" type="ParallaxLayer" parent="ParallaxBackground" unique_id=959309798]
+motion_scale = Vector2(0.4, 0.4)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite" type="Sprite2D" parent="ParallaxBackground/3" unique_id=1640204052]
+position = Vector2(0, -10)
+scale = Vector2(1, 1.04808)
+texture = ExtResource("6_p1i8u")
+centered = false
+
+[node name="2" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1209000916]
+motion_scale = Vector2(0.5, 0.5)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite" type="Sprite2D" parent="ParallaxBackground/2" unique_id=1899888116]
+position = Vector2(0, -10)
+scale = Vector2(1, 1.04808)
+texture = ExtResource("7_2dvii")
+centered = false
+
+[node name="1" type="ParallaxLayer" parent="ParallaxBackground" unique_id=91503743]
+motion_scale = Vector2(1.5, 1.5)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite" type="Sprite2D" parent="ParallaxBackground/1" unique_id=1798590953]
+position = Vector2(0, -15)
+scale = Vector2(1, 1.04808)
+texture = ExtResource("8_uehro")
+centered = false
+
+[node name="levelend" parent="." unique_id=292134922 instance=ExtResource("10_p1i8u")]
+position = Vector2(529, 163)
+next_level = "tropic"
+
+[node name="CollisionShape2D" parent="levelend" index="0"]
+position = Vector2(311, -76.75)
+shape = SubResource("RectangleShape2D_2dvii")
+
+[node name="Enemy" parent="." unique_id=1740496086 instance=ExtResource("11_2dvii")]
+position = Vector2(69, 149)
+
+[node name="Enemy2" parent="." unique_id=2041570319 instance=ExtResource("11_2dvii")]
+position = Vector2(238, 86)
+
+[editable path="levelend"]
